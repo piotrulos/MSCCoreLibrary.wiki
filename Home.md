@@ -1,3 +1,3 @@
 Welcome to the MSCCoreLibrary wiki!
 
-[GameTime Class](url)
+[GameTime Class](GameTime-Class)
