@@ -1,3 +1,3 @@
-Welcome to the MSCCoreLibrary wiki!
+# [Action Scheduler](ActionScheduler)
 
-## [GameTime Class](GameTime-Class)
+# [GameTime Class](GameTime-Class)
