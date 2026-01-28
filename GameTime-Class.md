@@ -1,6 +1,4 @@
-# GameTime Class
-
-## Getting Time and Date
+# Getting Time and Date
 * **[int]** `Hour` Current ingame hour from 0 - 23
 
 * **[int]** `Minute` Current ingame minute from 0-59
@@ -13,10 +11,10 @@
 
 * **[string]** `CurrentTime` Formatted string (hh:mm) containing current time of day
 
-## Invoking Actions on Day Change
+# Invoking Actions on Day Change
 Add your action (`void(Days day)`) to event `OnNextDay`. 
 
 `day` is the day which the game changed to.
 
-#### Example:
+### Example:
 `MSCCoreLibrary.GameTime.OnNextDay += (day) => ModConsole.Log($"It's now {day}");`
