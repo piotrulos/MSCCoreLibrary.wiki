@@ -5,7 +5,7 @@
 
 * **[int]** `Minute` Current ingame minute from 0-59
 
-* **[Days]** `Day` Current ingame day from Monday to Sunday
+* **[[Days](enum-Days)]** `Day` Current ingame day from Monday to Sunday
 
 * **[bool]** `IsWeekend` True if its currently Saturday or Sunday
 
