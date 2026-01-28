@@ -1,5 +1,5 @@
 
-### Days:
+### Days
 
 `Monday`
 
@@ -15,7 +15,7 @@
 
 `Sunday`  
 
-### Combinations:
+### Combinations
 
 `Week` (Monday - Friday)
 
@@ -23,5 +23,11 @@
 
 `All` (Every day)
 
-### Special: 
-`Invalid`
+---
+### Notes
+`Days` is a set of bit fields, so you can use bitwise operations to easily specify which day you want.
+#### Examples
+`Days.Monday | Days.Friday` selects Monday and Friday.
+
+`Days.Week & ~Days.Wednesday` selects Monday, Tuesday, Thursday and Friday.
+
