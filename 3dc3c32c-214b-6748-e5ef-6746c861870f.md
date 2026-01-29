@@ -1,7 +1,7 @@
 # MSCCoreLibrary Namespace
 
 
-\[Missing &lt;summary&gt; documentation for "N:MSCCoreLibrary"\]
+
 
 
 
