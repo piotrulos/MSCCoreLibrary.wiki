@@ -51,4 +51,3 @@
       - [Hour Property](b8d00f46-4609-a73a-5e57-8268d9a29634)
       - [Minute Property](5322e527-4778-81fb-a93d-c12a975a7abf)
       - [OneTimeAction Property](bf5147f6-2259-3169-0cfb-67e0de266b23)
-    - [ScheduledAction Methods](d4ba5729-309a-b70d-2e60-5d40b51f9235)
