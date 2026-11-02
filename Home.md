@@ -1,6 +1,6 @@
 # MSCCoreLibrary Namespace
 
-
+Helper library for in-game functions.
 
 
 
